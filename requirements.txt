@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-openai
+langchain-ollama
+openai
+nornir
+nornir-netmiko
+netmiko
+diagrams
+python-dotenv
+pydantic
